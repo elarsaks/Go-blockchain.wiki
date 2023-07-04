@@ -1,3 +1,5 @@
-# Welcome to the Go-blockchain wiki!
+# BLOCKCHAIN IN GOLANG
 # 🚧 UNDER DEVELOPMENT 🚧
+
+# TODO: Build out proper wiki
 

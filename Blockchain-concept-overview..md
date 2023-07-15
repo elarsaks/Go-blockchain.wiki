@@ -91,11 +91,17 @@ In our project, we use blockchain technology to create a secure and transparent 
 
 ## Blockchain in the Project
 
-_Explanation of how blockchain is used in your project. Details on any specific customizations or unique features in your project's implementation of blockchain._
+In our project, we use blockchain technology to create a secure and transparent system for managing transactions. The blockchain is implemented using Golang and is composed of multiple miner nodes that perform mining operations and maintain the integrity of the blockchain.
+
+The blockchain is accessed and interacted with through a React-based client UI, which provides a visual dashboard for users. The client UI communicates with the blockchain through an API gateway, which is a Golang web server that handles requests and forwards them to the appropriate blockchain APIs.
+
+We use Docker to ensure easy deployment and scalability of the blockchain application.
 
 ## Getting Started with the Project
 
-_Instructions on how to set up and run your project. Any prerequisites or dependencies._
+You can follow the instructions for installing and running the project in Docker on the project's GitHub page: [https://github.com/elarsaks/Go-blockchain](https://github.com/elarsaks/Go-blockchain).
+
+You can also view a live example of the project here: [https://elarsaks.github.io/Go-blockchain/](https://elarsaks.github.io/Go-blockchain/)
 
 ## FAQs
 

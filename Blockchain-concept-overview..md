@@ -99,8 +99,17 @@ _Instructions on how to set up and run your project. Any prerequisites or depend
 
 ## FAQs
 
-_Answers to common questions about blockchain or your project._
+We understand that blockchain can be a complex topic, and you may have questions about it or about our project. While we don't have any frequently asked questions yet, we encourage you to reach out with any questions or concerns you may have. We're always here to help and we'll update this section as common questions arise.
 
 ## Resources and Further Reading
 
-_Links to resources for further learning about blockchain. References to any materials or sources that were particularly helpful in building your project._
+The blockchain part of our project was built based on the Udemy course: [Golang: How to build a blockchain in Go](https://www.udemy.com/course/golang-how-to-build-a-blockchain-in-go/). This course provides a practical guide to building a blockchain using Go.
+
+We would like to give credit to the course instructors, [Jun Sakai](https://www.udemy.com/user/jun-sakai/) and [Yuko Sakai](https://www.udemy.com/user/yuko-sakai/), for the valuable knowledge and insights shared in the course. 
+
+- **Jun Sakai** is a senior software engineer at Splunk, Inc., a gold medalist soccer player at the East Asian Games, and a personal investor. He has a wealth of experience in the tech industry, from starting his own company in Hawaii to working at a start-up in the US.
+
+- **Yuko Sakai** is the founder of Pegasus Root LLC/RK Creations, specializing in tax/business incorporation. She is also passionate about teaching IT and linguistics. Yuko is bilingual and bicultural in English and Japanese and has a deep understanding of business practices in both Japan and the US.
+
+We highly recommend this course for anyone interested in learning more about implementing blockchain in Go.
+

@@ -28,13 +28,39 @@ Whether you're a seasoned developer, a student, or just a technology enthusiast,
 
 Blockchain, as the name suggests, is a chain of blocks. But instead of a physical chain, it's a digital one, and the blocks are made up of digital pieces of information. Each block records multiple transactions and every time a new transaction occurs on the blockchain, a record of that transaction is added to every participant's ledger. Let's break down the key terms and concepts:
 
-- **Block**: Each block contains a number of transactions. Once a block is completed with transactions, it's added to the chain.
+- **Transaction**: In the context of blockchain, a [transaction](https://github.com/elarsaks/Go-blockchain/blob/main/block/transaction.go) represents any action taken within the system. For example, in a cryptocurrency blockchain, a transaction typically involves the transfer of currency between two parties.   
+```go
+type Transaction struct {
+	senderBlockchainAddress    string
+	recipientBlockchainAddress string
+	value                      float32
+}
+```
+<br>
+
+- **Block**: Each [block](https://github.com/elarsaks/Go-blockchain/blob/main/block/block.go) contains: timestamp, nonce, previousHash and a array of transactions. Once a [block](https://github.com/elarsaks/Go-blockchain/blob/main/block/block.go) is completed with transactions, it's added to the [chain](https://github.com/elarsaks/Go-blockchain/blob/main/block/blockchain.go).  
+
+  - **timestamp**: It represents the time at which the block is created or added to the blockchain. It is typically represented as a Unix timestamp, which is the number of seconds elapsed since January 1, 1970.
+
+  - **nonce**: It is an arbitrary number that is used in the process of mining a block. Mining is the computational process of finding a solution to a mathematical problem that validates the block and adds it to the blockchain. The nonce is part of the solution and is incremented until a valid solution is found.
+
+  - **previousHash**: It is a hash value that represents the cryptographic link to the previous block in the blockchain. Each block contains the hash of the previous block, which creates a chain-like structure. This property ensures the integrity and immutability of the blockchain since modifying the data in one block would require recalculating the hash values for all subsequent blocks.
+
+  - **transactions**: It is a list of Transactions. The transactions array holds all the transactions included in the current block.
+
+```go
+type Block struct {
+	timestamp    int64
+	nonce        int
+	previousHash [32]byte
+	transactions []*Transaction
+}
+```
+<br>
 
 - **Chain**: The chain is the public database where all the blocks of transactions are chained together and stored.
 
 - **Node**: Each participant in the blockchain network is a node. Each node has a full copy of the entire blockchain.
-
-- **Transaction**: A transaction represents any action in the blockchain. For example, in a cryptocurrency blockchain, a transaction is usually a transfer of currency between two parties.
 
 - **Mining**: Mining is the process of validating and adding new transactions to a block. Miners use powerful computers to solve complex mathematical problems that validate transactions. The first miner to solve the problem gets to add the new block to the chain and is rewarded with cryptocurrency.
 

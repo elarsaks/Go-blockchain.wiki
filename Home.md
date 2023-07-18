@@ -133,7 +133,6 @@ go run main.go wallet_server.go -port 8080 -gateway http://127.0.0.1:5001
 |------------------|-------------------------------------|
 | blockshain_server | [http://localhost:3000](http://localhost:3000) |
 
-<br></br>
 **NOTE:**  
 **These commands run only one miner. If you want to run multiple miners, open multiple new terminals and run the same command with different port numbers.**
 

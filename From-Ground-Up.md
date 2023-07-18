@@ -1,1 +1,0 @@
-#Understanding Blockchain: From Ground Up

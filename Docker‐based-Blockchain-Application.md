@@ -29,7 +29,7 @@ Users can access the client UI to interact with the blockchain. The API gateway 
 ## Installation and running
 
 <br></br>
-### Run full-stack app in Docker
+### Run all in Docker
 **Dependencies:**  
 - Docker & Docker Compose  
 
@@ -99,7 +99,7 @@ go run main.go blockchain_server.go -port 5001
 
 ---
 <br></br>
-### Run sinlge Miner / Node as standalone
+### Run Miner / Node as standalone
 **Dependenies:**  
 - Golang
 - Air  

@@ -7,12 +7,14 @@ This project is a Docker-based blockchain application that is currently under de
 
 2. **Community Resource:** I'm dedicated to creating a robust codebase that can serve as a valuable learning resource for anyone interested in this technology.
 
+<br></br>
 ## Workflow
 
 Users can access the client UI to interact with the blockchain. The API gateway processes these interactions and communicates with the blockchain miner nodes. These nodes then process transactions and maintain the distributed ledger of the blockchain.
 
 **The Docker configuration of this application ensures easy deployment and scalability, making it a robust and flexible solution for blockchain applications.**
 
+<br></br>
 ## Components
 
 - **Client UI (React Dashboard):** The client user interface is a visual dashboard built using React. This dashboard serves as the primary point of interaction for users with the blockchain. It provides a user-friendly interface for executing various operations on the blockchain.
@@ -23,9 +25,11 @@ Users can access the client UI to interact with the blockchain. The API gateway 
 
 <img src="https://saks.digital/wp-content/uploads/2023/07/some.png" alt="Image Description" />
 
-
+<br></br>
 ## Installation and running
-### As microservices in Docker
+
+<br></br>
+### Run full-stack app in Docker
 #### Dependencies
 - Docker & Docker Compose
 
@@ -45,8 +49,9 @@ docker-compose up --build
 | miner_3         | [http://localhost:5003](http://localhost:5003) |
 
 ---
+<br></br>
+### Run React Dashboard as standalone 
 
-### Run React Dashboard as standalone
 #### Dependenies
 - Node v17
 
@@ -63,15 +68,76 @@ To run the UI, use the following command in this folder:
 ```bash
 npm start
 ```
+**App will start on port:**
+| App              | URL                                 |
+|------------------|-------------------------------------|
+| react_dashboard | [http://localhost:3000](http://localhost:3000) |
 
 ---
-
+<br></br>
 ### Run Wallet Server as standalone
+#### Dependenies
+- Golang
+- Air
+
+#### Installation
+If you haven't already installed the project from the parent folder, follow these steps to set up the Wallet Server:
+
+1. Navigate to the root folder of the project in your terminal.
+
+2. Run the following command to download the necessary dependencies:
+
+```bash
+go mod tidy
+```
+
+#### Running
+To run the app with the Air library (live reloading), execute the following command in *Go-Blockchain/wallet_server/*:
+```bash
+PORT=8081 HOST=127.0.0.1 GATEWAY_PORT=5001 air
+```
+
+To run it directly via Golang, execute the following command in this folder:
+```bash
+go run main.go blockchain_server.go -port 5001
+```
+
+---
+<br></br>
 ### Run sinlge Miner / Node as standalone
 
-**Note:** To run each apps separately, check for ReadMe files in each app folder:
-- `react_dashboard/ReadMe.md`
-- `wallet_server/ReadMe.md`
-- `blockchain_server/Readme.md`
+#### Dependenies
+- Golang
+- Air
+
+#### Installation
+
+Follow the steps below to set up the Blockchain Server:
+
+1. Navigate to the root folder of the project in your terminal.
+
+2. Run the following command to download the necessary dependencies:
+
+```bash
+go mod tidy
+```
+
+#### Running
+To run the app with the Air library (live reloading), execute the following command in *Go-Blockchain/blockshain_server/*:
+```bash
+PORT=5001 air
+```
+*OR*  
+
+To run it directly via Golang, execute the following command in *Go-Blockchain/blockshain_server/*:
+```bash
+go run main.go wallet_server.go -port 8080 -gateway http://127.0.0.1:5001
+```
+
+**Note:**  
+These commands run only one miner. If you want to run multiple miners, open multiple new terminals and run the same command with different port numbers.
+
+Feel free to adjust the port numbers as needed to run multiple miners concurrently.
+
 
 

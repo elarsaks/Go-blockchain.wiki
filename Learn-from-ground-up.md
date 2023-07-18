@@ -1,27 +1,31 @@
-*🚧 UNDER DEVELOPMENT 🚧*
+# 🚧 UNDER DEVELOPMENT 🚧
 
-- **Transaction**:    
-//  TODO
-
-- **Block**:    
+## Transaction
 //  TODO
 
-  - **timestamp**:    
+## Block
 //  TODO
 
-  - **nonce**:    
+### timestamp
 //  TODO
 
-  - **previousHash**:    
-//  TODO
-  - **transactions**:    
+### nonce
 //  TODO
 
-- **Blockhain**:    
+### previousHash
 //  TODO
-- **Node / Miner**:    
+
+### transactions
 //  TODO
-- **Mining**:   
+
+## Blockchain
 //  TODO
-- **Consensus**:   
+
+## Node / Miner
+//  TODO
+
+## Mining
+//  TODO
+
+## Consensus
 //  TODO

@@ -30,10 +30,10 @@ Users can access the client UI to interact with the blockchain. The API gateway 
 
 <br></br>
 ### Run full-stack app in Docker
-#### Dependencies
-- Docker & Docker Compose
+**Dependencies:**  
+- Docker & Docker Compose  
 
-#### Running
+**Running:**  
 - To run full-stack application  docker, at the root of this project folder run:
 ```bash
 docker-compose up --build
@@ -51,52 +51,47 @@ docker-compose up --build
 ---
 <br></br>
 ### Run React Dashboard as standalone 
+**Dependenies:**    
+- Node v17  
 
-#### Dependenies
-- Node v17
-
-#### Installation
-
+**Installation:**  
 To set up the UI (client), run the following command in this *Go-Blockchain/react_dashboard/*:
-
 ```bash
 npm install
 ```
 
-#### Running
+**Running:**  
 To run the UI, use the following command in this folder:
 ```bash
 npm start
 ```
+
 **App will start on port:**
 | App              | URL                                 |
 |------------------|-------------------------------------|
 | react_dashboard | [http://localhost:3000](http://localhost:3000) |
 
+
 ---
 <br></br>
 ### Run Wallet Server as standalone
-#### Dependenies
+**Dependenies:**  
 - Golang
-- Air
+- Air  
 
-#### Installation
+**Installation:**  
 If you haven't already installed the project from the parent folder, follow these steps to set up the Wallet Server:
-
 1. Navigate to the root folder of the project in your terminal.
-
 2. Run the following command to download the necessary dependencies:
-
 ```bash
 go mod tidy
 ```
 
-#### Running
+**Running:**  
 To run the app with the Air library (live reloading), execute the following command in *Go-Blockchain/wallet_server/*:
 ```bash
 PORT=8081 HOST=127.0.0.1 GATEWAY_PORT=5001 air
 ```
-
 To run it directly via Golang, execute the following command in this folder:
 ```bash
 go run main.go blockchain_server.go -port 5001
@@ -105,29 +100,24 @@ go run main.go blockchain_server.go -port 5001
 ---
 <br></br>
 ### Run sinlge Miner / Node as standalone
-
-#### Dependenies
+**Dependenies:**  
 - Golang
-- Air
+- Air  
 
-#### Installation
-
-Follow the steps below to set up the Blockchain Server:
-
+**Installation:**  
 1. Navigate to the root folder of the project in your terminal.
-
 2. Run the following command to download the necessary dependencies:
-
 ```bash
 go mod tidy
 ```
 
-#### Running
+**Running:**  
 To run the app with the Air library (live reloading), execute the following command in *Go-Blockchain/blockshain_server/*:
 ```bash
 PORT=5001 air
 ```
-*OR*  
+
+**OR:**  
 
 To run it directly via Golang, execute the following command in *Go-Blockchain/blockshain_server/*:
 ```bash

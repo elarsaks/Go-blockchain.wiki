@@ -8,14 +8,14 @@ This project is a Docker-based blockchain application that is currently under de
 2. **Community Resource:** I'm dedicated to creating a robust codebase that can serve as a valuable learning resource for anyone interested in this technology.
 
 <br></br>
-## Workflow
+# Workflow
 
 Users can access the client UI to interact with the blockchain. The API gateway processes these interactions and communicates with the blockchain miner nodes. These nodes then process transactions and maintain the distributed ledger of the blockchain.
 
 **The Docker configuration of this application ensures easy deployment and scalability, making it a robust and flexible solution for blockchain applications.**
 
 <br></br>
-## Components
+# Components
 
 - **Client UI (React Dashboard):** The client user interface is a visual dashboard built using React. This dashboard serves as the primary point of interaction for users with the blockchain. It provides a user-friendly interface for executing various operations on the blockchain.
 
@@ -26,10 +26,10 @@ Users can access the client UI to interact with the blockchain. The API gateway 
 <img src="https://saks.digital/wp-content/uploads/2023/07/some.png" alt="Image Description" />
 
 <br></br>
-## Installation and running
+# Installation and running
 
 <br></br>
-### Run all in Docker
+## Run all in Docker
 **Dependencies:**  
 - Docker & Docker Compose  
 
@@ -50,7 +50,7 @@ docker-compose up --build
 
 ---
 <br></br>
-### Run React Dashboard as standalone 
+## Run React Dashboard as standalone 
 **Dependenies:**    
 - Node v17  
 
@@ -74,7 +74,7 @@ npm start
 
 ---
 <br></br>
-### Run Wallet Server as standalone
+## Run Wallet Server as standalone
 **Dependenies:**  
 - Golang
 - Air  
@@ -99,7 +99,7 @@ go run main.go blockchain_server.go -port 5001
 
 ---
 <br></br>
-### Run Miner / Node as standalone
+## Run Miner / Node as standalone
 **Dependenies:**  
 - Golang
 - Air  

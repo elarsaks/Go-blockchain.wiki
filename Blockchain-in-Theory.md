@@ -1,5 +1,4 @@
 # Go Blockchain
-# 🚧 UNDER DEVELOPMENT 🚧
 ## Table of Contents
 
 1. [Introduction](#introduction)
@@ -26,19 +25,11 @@ Whether you're a seasoned developer, a student, or just a technology enthusiast,
 
 ## Blockchain Basics
 
-Blockchain, as the name suggests, is a chain of blocks. But instead of a physical chain, it's a digital one, and the blocks are made up of digital pieces of information. Each block records multiple transactions and every time a new transaction occurs on the blockchain, a record of that transaction is added to every participant's ledger. Let's break down the key terms and concepts:
+Blockchain, as the name suggests, is a chain of blocks. However, it's not a physical chain but a digital one, and the blocks consist of digital pieces of information. Each block records multiple transactions, and every time a new transaction occurs on the blockchain, a record of that transaction is added to every participant's ledger. Let's break down the key terms and concepts:
 
-- **Transaction**: In the context of blockchain, a [transaction](https://github.com/elarsaks/Go-blockchain/blob/main/block/transaction.go) represents any action taken within the system. For example, in a cryptocurrency blockchain, a transaction typically involves the transfer of currency between two parties.   
-```go
-type Transaction struct {
-	senderBlockchainAddress    string
-	recipientBlockchainAddress string
-	value                      float32
-}
-```
-<br>
+- **Transaction**: In the context of blockchain, a transaction represents any action taken within the system. For example, in a cryptocurrency blockchain, a transaction typically involves the transfer of currency between two parties. A transaction in code might be represented as a structure with fields for the sender's address, the recipient's address, and the value of the transaction.
 
-- **Block**: Each [block](https://github.com/elarsaks/Go-blockchain/blob/main/block/block.go) contains: timestamp, nonce, previousHash and a array of transactions. Once a [block](https://github.com/elarsaks/Go-blockchain/blob/main/block/block.go) is completed with transactions, it's added to the [chain](https://github.com/elarsaks/Go-blockchain/blob/main/block/blockchain.go).  
+- **Block**: Each block contains a timestamp, nonce, previousHash, and an array of transactions. Once a block is completed with transactions, it's added to the chain. 
 
   - **timestamp**: It represents the time at which the block is created or added to the blockchain. It is typically represented as a Unix timestamp, which is the number of seconds elapsed since January 1, 1970.
 
@@ -48,16 +39,6 @@ type Transaction struct {
 
   - **transactions**: It is a list of Transactions. The transactions array holds all the transactions included in the current block.
 
-```go
-type Block struct {
-	timestamp    int64
-	nonce        int
-	previousHash [32]byte
-	transactions []*Transaction
-}
-```
-<br>
-
 - **Chain**: The chain is the public database where all the blocks of transactions are chained together and stored.
 
 - **Node**: Each participant in the blockchain network is a node. Each node has a full copy of the entire blockchain.
@@ -65,23 +46,6 @@ type Block struct {
 - **Mining**: Mining is the process of validating and adding new transactions to a block. Miners use powerful computers to solve complex mathematical problems that validate transactions. The first miner to solve the problem gets to add the new block to the chain and is rewarded with cryptocurrency.
 
 - **Consensus**: Consensus mechanisms are the rules that blockchain participants follow to agree on the state of the blockchain. The most common consensus mechanisms are Proof of Work (PoW) and Proof of Stake (PoS).
-
-Understanding these basic terms and concepts is the first step in understanding how blockchain works. In the following sections, we'll delve deeper into the structure and security of blockchain, as well as its various use cases.
-
-## Consensus Mechanisms
-
-In a blockchain network, consensus mechanisms are the protocols that ensure all nodes are synchronized with each other and agree on which blocks are valid and can be added to the blockchain. They are crucial for maintaining the integrity and security of a blockchain network.
-
-Consensus mechanisms solve the problem of trust in a decentralized network where there is no central authority. They ensure that all transactions are confirmed and validated by a majority of nodes in the network. This makes it nearly impossible for a single entity to take control of the network or to manipulate the data recorded on the blockchain.
-
-There are several types of consensus mechanisms used in blockchain networks, but the most common ones are Proof of Work (PoW) and Proof of Stake (PoS).
-
-- **Proof of Work (PoW)**: This is the consensus algorithm used by Bitcoin and many other cryptocurrencies. In PoW, miners compete to solve a complex mathematical problem, and the first one to solve it gets to add a new block to the blockchain. The downside of PoW is that it requires a lot of computational power and energy. **Our project uses the Proof of Work consensus mechanism.**
-
-- **Proof of Stake (PoS)**: In PoS, the creator of a new block is chosen based on their stake, or ownership, of the cryptocurrency. This method is more energy-efficient than PoW, but it can lead to centralization, as those with more coins have more power.
-
-Understanding consensus mechanisms is key to understanding how blockchain networks operate and maintain their security and integrity.
-
 
 ## Blockchain Security
 
@@ -114,20 +78,6 @@ Blockchain technology has a wide range of applications beyond just cryptocurrenc
 - **Decentralized Autonomous Organizations (DAOs)**: These are organizations that are run by smart contracts on the blockchain, with decisions made by members of the organization rather than a central authority.
 
 In our project, we use blockchain technology to create a secure and transparent system for managing transactions. This is just one of the many potential applications of blockchain, demonstrating its versatility and potential for innovation.
-
-## Blockchain in the Project
-
-In our project, we use blockchain technology to create a secure and transparent system for managing transactions. The blockchain is implemented using Golang and is composed of multiple miner nodes that perform mining operations and maintain the integrity of the blockchain.
-
-The blockchain is accessed and interacted with through a React-based client UI, which provides a visual dashboard for users. The client UI communicates with the blockchain through an API gateway, which is a Golang web server that handles requests and forwards them to the appropriate blockchain APIs.
-
-We use Docker to ensure easy deployment and scalability of the blockchain application.
-
-## Getting Started with the Project
-
-You can follow the instructions for installing and running the project in Docker on the project's GitHub page: [https://github.com/elarsaks/Go-blockchain](https://github.com/elarsaks/Go-blockchain).
-
-You can also view a live example of the project here: [https://elarsaks.github.io/Go-blockchain/](https://elarsaks.github.io/Go-blockchain/)
 
 ## FAQs
 

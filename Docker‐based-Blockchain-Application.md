@@ -35,7 +35,7 @@ Users can access the client UI to interact with the blockchain. The API gateway 
 docker-compose up --build
 ```
 
-### Apps will start on ports:
+**Apps will start on ports:**
 | App              | URL                                 |
 |------------------|-------------------------------------|
 | react_dashboard | [http://localhost:3000](http://localhost:3000) |
@@ -43,6 +43,31 @@ docker-compose up --build
 | miner_1         | [http://localhost:5001](http://localhost:5001) |
 | miner_2         | [http://localhost:5002](http://localhost:5002) |
 | miner_3         | [http://localhost:5003](http://localhost:5003) |
+
+---
+
+### Run React Dashboard as standalone
+#### Dependenies
+- Node v17
+
+#### Installation
+
+To set up the UI (client), run the following command in this *Go-Blockchain/react_dashboard/*:
+
+```bash
+npm install
+```
+
+#### Running
+To run the UI, use the following command in this folder:
+```bash
+npm start
+```
+
+---
+
+### Run Wallet Server as standalone
+### Run sinlge Miner / Node as standalone
 
 **Note:** To run each apps separately, check for ReadMe files in each app folder:
 - `react_dashboard/ReadMe.md`

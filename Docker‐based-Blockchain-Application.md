@@ -1,6 +1,4 @@
 
-# Docker-based Blockchain Application
-
 This project is a Docker-based blockchain application that is currently under development. It is written in Golang and features a user interface built in React. The application is composed of several key components, each serving a unique role in the overall functionality of the system.
 
 ## Components

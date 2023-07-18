@@ -1,5 +1,17 @@
-#About
+# About
 This project is a Docker-based blockchain application that is currently under development. It is written in Golang and features a user interface built in React. The application is composed of several key components, each serving a unique role in the overall functionality of the system.
+
+**This project serves two main purposes:**
+
+1. **Skill Development:** It provides an excellent opportunity to push the boundaries of my technical skills and deepen my understanding of Blockchain technology.
+
+2. **Community Resource:** I'm dedicated to creating a robust codebase that can serve as a valuable learning resource for anyone interested in this technology.
+
+## Workflow
+
+Users can access the client UI to interact with the blockchain. The API gateway processes these interactions and communicates with the blockchain miner nodes. These nodes then process transactions and maintain the distributed ledger of the blockchain.
+
+**The Docker configuration of this application ensures easy deployment and scalability, making it a robust and flexible solution for blockchain applications.**
 
 ## Components
 
@@ -9,21 +21,9 @@ This project is a Docker-based blockchain application that is currently under de
 
 - **Blockchain Miner Nodes (Golang APIs):** The backbone of the blockchain is formed by three Golang APIs that function as blockchain miner nodes. These nodes are responsible for performing mining operations and maintaining the integrity of the blockchain.
 
-## Workflow
 
-Users can access the client UI to interact with the blockchain. The API gateway processes these interactions and communicates with the blockchain miner nodes. These nodes then process transactions and maintain the distributed ledger of the blockchain.
 
-The Docker configuration of this application ensures easy deployment and scalability, making it a robust and flexible solution for blockchain applications.
-
-## Project Goals
-
-This project serves two main purposes:
-
-1. **Skill Development:** It provides an excellent opportunity to push the boundaries of my technical skills and deepen my understanding of Blockchain technology.
-
-2. **Community Resource:** I'm dedicated to creating a robust codebase that can serve as a valuable learning resource for anyone interested in this technology.
-
----
+<img src="https://saks.digital/wp-content/uploads/2023/07/some.png" alt="Image Description" />
 
 ## Installation & Running
 ### Dependencies

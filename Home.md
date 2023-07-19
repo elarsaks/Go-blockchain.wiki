@@ -90,16 +90,16 @@ go mod tidy
 **Running:**  
 To run the app with the Air library (live reloading), execute the following command in *Go-Blockchain/wallet_server/*:
 ```bash
-PORT=8081 HOST=127.0.0.1 GATEWAY_PORT=5001 air
+PORT=5000 HOST=127.0.0.1 GATEWAY_PORT=5001 air
 ```
 To run it directly via Golang, execute the following command in this folder:
 ```bash
-go run main.go blockchain_server.go -port 5001
+go run main.go
 ```
 **App will start on port:**
 | App              | URL                                 |
 |------------------|-------------------------------------|
-| wallet_server | [http://localhost:3000](http://localhost:3000) |
+| wallet_server | [http://localhost:5000](http://localhost:5000) |
 
 ---
 <br></br>
